@@ -3,8 +3,9 @@
 		"io.github.github/github-mcp-server": {
 			"type": "http",
 			"url": "https://api.githubcopilot.com/mcp/",
-			"gallery": "https://api.mcp.github.com",
-			"version": "1.8.0"
+			"tools": [
+				"*"
+			]
 		},
 		"io.github.upstash/context7": {
 			"type": "stdio",
